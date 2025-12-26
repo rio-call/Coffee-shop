@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>الملف الشخصي</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="profile.css">
+<script src="finjanCoffee.js"></script>
+</head>
+
+<body>
+
+<header class="head">
+    <div class="logo">فِنجان</div>
+    <nav class="links">
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="finjanCoffee.html">قائمة القهوة</a></li>
+            <li><a href="index.html">قصتنا</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+    </nav>
+    <a href="login.html" class="headBtn">تسجيل دخول </a>
+    </header>
+         <section class="profile">
+    <h2 id="welcome"></h2>
+    </section>
+</head>
+
+
+
+    <h3>⭐ المفضلات</h3>
+    <div id="favList" class="fav-list"></div>
+
+    <button class="logout-btn" onclick="logout()"> تسجيل خروج</button>
+</section>
+
+<script>
+const user = localStorage.getItem("user") || "زائر";
+document.getElementById("welcome").innerText = "مرحبًا " + user +  " نورتينا تاني ";
+
+const favList = document.getElementById("favList");
+let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+
+if (favorites.length === 0) {
+    favList.innerHTML = "<p>لا توجد مفضلات بعد</p>";
+} else {
+    favorites.forEach((item, index) => {
+        favList.innerHTML += `
+            <div class="fav-card">
+                <img src="${item.img}">
+                <h4>${item.name}</h4>
+                <button onclick="removeFav(${index})">حذف</button>
+            </div>
+        `;
+    });
+}
+
+function removeFav(index) {
+    let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+    favorites.splice(index, 1);
+    localStorage.setItem("favorites", JSON.stringify(favorites));
+    location.reload();
+}
+
+function logout() {
+    localStorage.removeItem("user");
+    window.location.href = "index.html";
+}
+</script>
+   <footer class="footer">
+            <div class="footer-container">
+                <div class="brand">
+                <h2 class="footer-logo">فِنجان</h2>
+                <p>نحن نحمص الشغف ونقدمه في كل فنجان. انضم إلى عائلتنا وكم أول من يعلم عن محاصيلنا الجديدة</p>
+            </div>
+          
+           <p class="copyright"> &copy فِنجان 2025 جميع الحقوق محفوظة</p>
+            </div>
+        </footer>
+</body>
+</html>

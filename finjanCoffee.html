@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منيو فنجان | القهوة والمشروبات</title>
+    <link rel="stylesheet" href="finjanCoffee.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+</head>
+
+<body class="menu-page">
+    <!-- حبات القهوة المتحركة -->
+    <div class="floating-beans">
+        <div class="coffee-bean"><i class="fas fa-coffee"></i></div>
+        <div class="coffee-bean"><i class="fas fa-coffee"></i></div>
+        <div class="coffee-bean"><i class="fas fa-coffee"></i></div>
+        <div class="coffee-bean"><i class="fas fa-coffee"></i></div>
+        <div class="coffee-bean"><i class="fas fa-coffee"></i></div>
+        <div class="coffee-bean"><i class="fas fa-coffee"></i></div>
+    </div>
+
+<header class="head">
+        <div class="logo">فِنجان</div>
+        <nav class="links">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="finjanCoffee.html" class="active">قائمة القهوة</a></li>
+                <li><a href="index.html">قصتنا</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+        <a href="login.html" class="headBtn">تسجيل دخول </a>
+        
+    </header>
+    <!-- القسم الرئيسي للمنيو -->
+    <main class="menu-main">
+
+        <section class="menu-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title animate-text">
+                        <span class="text-part">قائـمة</span>
+                        <span class="highlight">المشروبات</span>
+                        <div class="menu-filters">
+                    </h1>
+                    <div class="menu-filters">
+  <a href="#hot" class="filter-link">مشروبات ساخنة</a>
+  <a href="#cold" class="filter-link">مشروبات باردة</a>
+   <a href="#milkshakes" class="filter-link">ميلك شيك</a>
+
+</div>
+                    <p class="hero-subtitle">
+                        اكتشف تشكيلتنا الواسعة من المشروبات المميزة
+                        <span class="pulse-text">✨ مع عروض خاصة تصل إلى 50% ✨</span>
+                    </p>
+
+                </div>
+            </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- قسم الخصومات المميزة -->
+        <section class="special-offers" id="offers">
+            <div class="container">
+                <div class="section-header">
+                    <div class="title-with-icon">
+                        <i class="fas fa-gift"></i>
+                        <h2 class="section-title">خصومات حصرية</h2>
+                    </div>
+                    <p class="section-subtitle">استفد من عروضنا المميزة ووفر أكثر</p>
+                    <div class="offer-timer">
+                        <i class="fas fa-clock"></i>
+                        <span>العرض ينتهي خلال: </span>
+                        <div class="timer" id="offerTimer">24:00:00</div>
+                    </div>
+                </div>
+
+                <div class="offers-grid">
+                    <!-- عرض 1 -->
+                    <div class="offer-card discount-50" data-category="hot offers bestseller">
+                        <div class="offer-badge">خصم 50%</div>
+                        <div class="card-image">
+                           <div ><img src="images/Caramel Toffee Iced Coffee.jpg" alt="لاتيه كراميل" class="drink-img"></div> 
+                            <button class="quick-view" data-id="1">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">لاتيه كراميل</h3>
+                            <div class="drink-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(128)</span>
+                            </div>
+                            <p class="drink-desc">مزيج من الإسبريسو والحليب مع صوص الكراميل</p>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">12 د.ل</span>
+                                    <span class="current-price">8 د.ل</span>
+                                </div>
+                                <div class="savings"> وفر 4 د.ل</div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add-to-cart" data-id="1">
+                                    <i class="fas fa-cart-plus"></i>  
+                                </button>
+                                <button class="add-favorite"
+                                  data-name="لاتيه كراميل"
+                                  data-img="images/Caramel Toffee Iced Coffee.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button>
+                                </button>
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="offer-card discount-40" data-category="cold offers">
+                        <div class="offer-badge">خصم 40%</div>
+                        <div class="card-image">
+                            <img src="images/frappiccino.jpg" alt="فرابتشينو" class="drink-img">
+                            <button class="quick-view" data-id="2">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">فرابتشينو موكا</h3>
+                            <div class="drink-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(95)</span>
+                            </div>
+                            <p class="drink-desc">قهوة مثلجة مع الشوكولاتة والكريمة</p>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">15 د.ل</span>
+                                    <span class="current-price">10 د.ل</span>
+                                </div>
+                                <div class="savings">وفر 5 د.ل</div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add-to-cart" data-id="2">
+                                    <i class="fas fa-cart-plus"></i>  
+                                </button>
+                                <button class="add-favorite"
+                                        data-name=" موكا"
+                                        data-img="images/frappiccino.jpg">
+                                        <i class="far fa-heart"></i>
+                                </button>
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- عرض 3 -->
+                    <div class="offer-card discount-35" data-category="milkshake offers bestseller">
+                        <div class="offer-badge">خصم 35%</div>
+                        <div class="card-image">
+                            <img src="images/Oreo Milkshake.jpg" alt="ميلك شيك أوريو" class="drink-img">
+                            <button class="quick-view" data-id="3">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">ميلك شيك أوريو</h3>
+                            <div class="drink-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(210)</span>
+                            </div>
+                            <p class="drink-desc">ميلك شيك كريمي مع بسكويت أوريو</p>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">18 د.ل</span>
+                                    <span class="current-price">8 د.ل</span>
+                                </div>
+                                <div class="savings">وفر 10 د.ل</div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add-to-cart" data-id="3">
+                                    <i class="fas fa-cart-plus"></i>  
+                                </button>
+                              <button class="add-favorite"
+                                data-name="ميلك شيك اوريو"
+                                 data-img="images/Oreo Milkshake.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- عرض 4 -->
+                    <div class="offer-card discount-30" data-category="juice offers">
+                        <div class="offer-badge">خصم 30%</div>
+                        <div class="card-image">
+                            <img src="images/strawberry.jpg" alt="عصير فراولة" class="drink-img">
+                            <button class="quick-view" data-id="4">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">عصير فراولة طازج</h3>
+                            <div class="drink-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(167)</span>
+                            </div>
+                            <p class="drink-desc">عصير فراولة طبيعي مع لمسة من النعناع</p>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">12 د.ل</span>
+                                    <span class="current-price">5 د.ل</span>
+                                </div>
+                                <div class="savings">وفر 7 د.ل</div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add-to-cart" data-id="4">
+                                    <i class="fas fa-cart-plus"></i>  
+                                </button>
+                                 <button class="add-favorite"
+                                    data-name="عصير فراولة "
+                                     data-img="images/strawberry.jpg">
+                                     <i class="far fa-heart"></i>
+                                    </button>
+                                </button>
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الأكثر مبيعاً -->
+        <section class="best-sellers" id="bestsellers">
+            <div class="container">
+                <div class="section-header">
+                    <div class="title-with-icon">
+                        <i class="fas fa-crown"></i>
+                        <h2 class="section-title">الأكثر مبيعاً</h2>
+                    </div>
+                    <p class="section-subtitle">مشروباتنا الأكثر طلباً من قبل العملاء</p>
+                    <div class="bestseller-count">
+                        <i class="fas fa-chart-line"></i>
+                        <span>+500 طلب أسبوعياً</span>
+                    </div>
+                </div>
+
+                <div class="bestsellers-grid">
+                    <!-- الأكثر مبيعاً 1 -->
+                    <div class="bestseller-card" data-category="hot bestseller">
+                        <div class="bestseller-badge">
+                            <i class="fas fa-crown"></i> #1 الأكثر مبيعاً
+                        </div>
+                        <div class="card-image">
+                            <img src="images/espresso.jpg" alt="إسبريسو" class="drink-img">
+                            <button class="quick-view" data-id="5">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <div class="drink-header">
+                                <h3 class="drink-name">إسبريسو إيطالي</h3>
+                                <div class="orders-count">
+                                    <i class="fas fa-fire"></i>
+                                    <span>432 طلب</span>
+                                </div>
+                            </div>
+                            <p class="drink-desc">قهوة مركزة قوية النكهة، مثالية لمحبين القهوة الأصيلة</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-seedling"></i> قهوة إيطالية</span>
+                                    <span><i class="fas fa-tint"></i> ماء ساخن</span>
+                                </div>
+                                <div class="price">
+                                    <span class="current-price">2,5 د.ل</span>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add-to-cart" data-id="5">
+                                    <i class="fas fa-cart-plus"></i>  
+                                </button>
+                                <button class="add-favorite"
+                                    data-name="الإسبريسوالايطالي"
+                                 data-img="images/espresso.jpg">
+                                 <i class="far fa-heart"></i>
+                                    </button>
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الأكثر مبيعاً 2 -->
+                    <div class="bestseller-card" data-category="cold bestseller offers">
+                        <div class="bestseller-badge">
+                            <i class="fas fa-crown"></i> #2 الأكثر مبيعاً
+                        </div>
+                        <div class="card-image">
+                            <img src="images/caramel ice coffee.jpg" alt="آيس كوفي" class="drink-img">
+                            <button class="quick-view" data-id="6">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <div class="drink-header">
+                                <h3 class="drink-name">آيس كوفي كراميل</h3>
+                                <div class="orders-count">
+                                    <i class="fas fa-fire"></i>
+                                    <span>398 طلب</span>
+                                </div>
+                            </div>
+                            <p class="drink-desc">قهوة مثلجة مع حليب بارد وصوص كراميل</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-seedling"></i> إسبريسو</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب</span>
+                                    <span><i class="fas fa-candy-cane"></i> كراميل</span>
+                                </div>
+                                <div class="price">
+                                    <span class="current-price">10 د.ل</span>
+                                    <span class="old-price">13د.ل</span>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add-to-cart" data-id="6">
+                                    <i class="fas fa-cart-plus"></i>  
+                                </button>
+                                 <button class="add-favorite"
+                                data-name="ايس كوفي كراميل"
+                                 data-img="images/caramel ice coffee.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button>
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الأكثر مبيعاً 3 -->
+                    <div class="bestseller-card" data-category="milkshake bestseller">
+                        <div class="bestseller-badge">
+                            <i class="fas fa-crown"></i> #3 الأكثر مبيعاً
+                        </div>
+                        <div class="card-image">
+                            <img src="images/Chocolate Brownie Milkshake.jpg" alt="ميلك شيك شوكولاتة" class="drink-img">
+                            <button class="quick-view" data-id="7">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <div class="drink-header">
+                                <h3 class="drink-name">ميلك شيك شوكولاتة</h3>
+                                <div class="orders-count">
+                                    <i class="fas fa-fire"></i>
+                                    <span>356 طلب</span>
+                                </div>
+                            </div>
+                            <p class="drink-desc">شوكولاتة كريمية مع حليب مثلج وتزيين بالشوكولاتة</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-candy-cane"></i> شوكولاتة بلجيكية</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب</span>
+                                    <span><i class="fas fa-ice-cream"></i> آيس كريم</span>
+                                </div>
+                                <div class="price">
+                                    <span class="current-price">11د.ل</span>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add-to-cart" data-id="7">
+                                    <i class="fas fa-cart-plus"></i>  
+                                </button>
+                                <button class="add-favorite"
+                                data-name="ميلك شيك شكلاطة"
+                                 data-img="images/Chocolate Brownie Milkshake.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button>
+                                </button>
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الأكثر مبيعاً 4 -->
+                    <div class="bestseller-card" data-category="juice bestseller offers">
+                        <div class="bestseller-badge">
+                            <i class="fas fa-crown"></i> #4 الأكثر مبيعاً
+                        </div>
+                        <div class="card-image">
+                            <img src="images/orange juice.jpg" alt="عصير برتقال" class="drink-img">
+                            <button class="quick-view" data-id="8">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <div class="drink-header">
+                                <h3 class="drink-name">عصير برتقال طازج</h3>
+                                <div class="orders-count">
+                                    <i class="fas fa-fire"></i>
+                                    <span>312 طلب</span>
+                                </div>
+                            </div>
+                            <p class="drink-desc">عصير برتقال طازج معلب أمامك، غني بفيتامين سي</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-lemon"></i> برتقال طازج</span>
+                                    <span><i class="fas fa-cube"></i> ثلج</span>
+                                    <span><i class="fas fa-leaf"></i> نعناع</span>
+                                </div>
+                                <div class="price">
+                                    <span class="current-price">9 د.ل</span>
+                                    <span class="old-price">13 د.ل</span>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add-to-cart" data-id="8">
+                                    <i class="fas fa-cart-plus"></i>  
+                                </button>
+                                <button class="add-favorite"
+                                data-name="عصير برتقال"
+                                 data-img="images/orange juice.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button>
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--الحاجات السخونة-->
+        <section class="drinks-section hot-drinks" id="hot">
+            <div class="container">
+                <div class="section-header">
+                    <div class="title-with-icon">
+                        <i class="fas fa-fire"></i>
+                        <h2 class="section-title">المشروبات الساخنة</h2>
+                    </div>
+                    <p class="section-subtitle">دفء يبدأ من أول رشفة ☕</p>
+                </div>
+
+                <div class="drinks-grid">
+                    <!-- قهوة عربية -->
+                    <div class="drink-card" data-category="hot bestseller offers">
+                        <div class="card-badges">
+                            <div class="badge bestseller">
+                                <i class="fas fa-crown"></i> الأكثر مبيعاً
+                            </div>
+                            <div class="badge discount">
+                                <i class="fas fa-tag"></i> خصم 25%
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/arabic coffee.jpg" alt="قهوة عربية" class="drink-img">
+                            <button class="quick-view" data-id="9">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">قهوة عربية أصيلة</h3>
+                            <p class="drink-desc">قهوة عربية مع الهيل والزعفران، تقدم في دلة وفناجين</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-seedling"></i> بن عربي</span>
+                                    <span><i class="fas fa-mortar-pestle"></i> هيل</span>
+                                    <span><i class="fas fa-flask"></i> زعفران</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">3,5 د.ل</span>
+                                    <span class="current-price">2 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="9">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                <button class="add-favorite"
+                                data-name="قهوةعربية"
+                                 data-img="images/arabic coffee.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- كابتشينو -->
+                    <div class="drink-card" data-category="hot">
+                        <div class="card-badges">
+                            <div class="badge popular">
+                                <i class="fas fa-star"></i> شعبي
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/cappuccino.jpg" alt="كابتشينو" class="drink-img">
+                            <button class="quick-view" data-id="10">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">كابتشينو إيطالي</h3>
+                            <p class="drink-desc">مزيج من الإسبريسو والحليب والرغوة بنسب متساوية</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-seedling"></i> إسبريسو</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب</span>
+                                    <span><i class="fas fa-cloud"></i> رغوة</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">4 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="10">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                 <button class="add-favorite"
+                                data-name="كابتشينو"
+                                 data-img="images/cappuccino.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                 <button class="add-favorite"
+                                data-name="كابتشينو"
+                                 data-img="images/cappuccino.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- شوكولاتة ساخنة -->
+                    <div class="drink-card" data-category="hot offers">
+                        <div class="card-badges">
+                            <div class="badge discount">
+                                <i class="fas fa-tag"></i> خصم 20%
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/hot choco.jpg" alt="شوكولاتة ساخنة" class="drink-img">
+                            <button class="quick-view" data-id="11">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">شوكولاتة ساخنة</h3>
+                            <p class="drink-desc">شوكولاتة بلجيكية غنية مع مارشميلو وكريمة</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-candy-cane"></i> شوكولاتة</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب</span>
+                                    <span><i class="fas fa-marshmallow"></i> مارشميلو</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">5 د.ل</span>
+                                    <span class="current-price">3 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="11">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                 
+                                 <button class="add-favorite"
+                                data-name="شوكولاتة ساخنة"
+                                 data-img="images/hot choco.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- موكا -->
+                    <div class="drink-card" data-category="hot bestseller">
+                        <div class="card-badges">
+                            <div class="badge bestseller">
+                                <i class="fas fa-crown"></i> الأكثر مبيعاً
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/mocha,moka.jpg" alt="موكا" class="drink-img">
+                            <button class="quick-view" data-id="13">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">موكا شوكولاتة</h3>
+                            <p class="drink-desc">مزيج رائع من القهوة والشوكولاتة مع رغوة الحليب</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-seedling"></i> إسبريسو</span>
+                                    <span><i class="fas fa-candy-cane"></i> شوكولاتة</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">10 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="13">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                 <button class="add-favorite"
+                                data-name="موكا شوكولاتة "
+                                 data-img="images/mocha,moka.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- قهوة تركية -->
+                    <div class="drink-card" data-category="hot">
+                        <div class="card-image">
+                            <img src="images/turkey coffee.jpg" alt="قهوة تركية" class="drink-img">
+                            <button class="quick-view" data-id="14">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">قهوة تركية</h3>
+                            <p class="drink-desc">قهوة مطحونة ناعماً تُحضر في الإبريق وتقدم في فناجين</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-seedling"></i> بن تركي</span>
+                                    <span><i class="fas fa-tint"></i> ماء</span>
+                                    <span><i class="fas fa-cube"></i> سكر</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">2 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="14">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                <button class="add-favorite"
+                                data-name="قهوة تركية"
+                                 data-img="images/turkey coffee.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المشروبات الباردة -->
+        <section class="drinks-section cold-drinks" id="cold">
+            <div class="container">
+                <div class="section-header">
+                    <div class="title-with-icon">
+                        <i class="fas fa-snowflake"></i>
+                        <h2 class="section-title">المشروبات الباردة</h2>
+                    </div>
+                    <p class="section-subtitle">انتعاش لا يقاوم في كل رشفة 🧊</p>
+                </div>
+
+                <div class="drinks-grid">
+                    <!-- آيس تي -->
+                    <div class="drink-card" data-category="cold">
+                        <div class="card-image">
+                            <img src="images/iceTea.jpg" alt="آيس تي" class="drink-img">
+                            <button class="quick-view" data-id="15">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">آيس تي ليمون</h3>
+                            <p class="drink-desc">شاي مثلج منعش مع نكهة الليمون والنعناع</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-leaf"></i> شاي أسود</span>
+                                    <span><i class="fas fa-lemon"></i> ليمون</span>
+                                    <span><i class="fas fa-cube"></i> ثلج</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">5 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="15">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                 <button class="add-favorite"
+                                data-name="ايس تي ليمون"
+                                 data-img="images/iceTea.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ليموناضة -->
+                    <div class="drink-card" data-category="cold bestseller">
+                        <div class="card-badges">
+                            <div class="badge bestseller">
+                                <i class="fas fa-crown"></i> الأكثر مبيعاً
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/lemon&mint.jpg" alt="ليموناضة" class="drink-img">
+                            <button class="quick-view" data-id="16">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">ليموناضة بالنعناع</h3>
+                            <p class="drink-desc">عصير ليمون طازج مع نعناع، منعش في الصيف</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-lemon"></i> ليمون طازج</span>
+                                    <span><i class="fas fa-leaf"></i> نعناع</span>
+                                    <span><i class="fas fa-cube"></i> ثلج</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">7 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="16">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                <button class="add-favorite"
+                                data-name=" ليموناضة"
+                                 data-img="images/lemon&mint.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- فرابتشينو فانيليا -->
+                    <div class="drink-card" data-category="cold offers">
+                        <div class="card-badges">
+                            <div class="badge discount">
+                                <i class="fas fa-tag"></i> خصم 15%
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/vanilla frapiccino.jpg" alt="فرابتشينو فانيليا" class="drink-img">
+                            <button class="quick-view" data-id="17">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">فرابتشينو فانيليا</h3>
+                            <p class="drink-desc">مشروب قهوة مثلج مخفوق مع نكهة الفانيليا</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-seedling"></i> قهوة</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب</span>
+                                    <span><i class="fas fa-ice-cream"></i> فانيليا</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">9د.ل</span>
+                                    <span class="current-price">4,5 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="17">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                 <button class="add-favorite"
+                                data-name=" فرابتشينو فانيليا"
+                                 data-img="images/vanilla frapiccino.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- آيس كوفي بارد -->
+                    <div class="drink-card" data-category="cold bestseller">
+                        <div class="card-badges">
+                            <div class="badge bestseller">
+                                <i class="fas fa-crown"></i> الأكثر مبيعاً
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/lotusIceCoffee.jpg" alt="آيس كوفي لوتس" class="drink-img">
+                            <button class="quick-view" data-id="18">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">آيس كوفي لوتس</h3>
+                            <p class="drink-desc">قهوة مثلجة مع حليب بارد وسكر، مثالية للصيف</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-seedling"></i> إسبريسو مثلج</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب بارد و لوتس</span>
+                                    <span><i class="fas fa-cube"></i> ثلج </span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">8د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="18">
+                                    <i class="fas fa-cart-plus"> </i>
+                                    <button class="add-favorite"
+                                data-name="ايس كوفي لوتس"
+                                 data-img="images/lotusIceCoffee.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                </button>
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  الميلك شيك -->
+        <section class="drinks-section milkshakes" id="milkshakes">
+            <div class="container">
+                <div class="section-header">
+                    <div class="title-with-icon">
+                        <i class="fas fa-ice-cream"></i>
+                        <h2 class="section-title">الميلك شيك</h2>
+                    </div>
+                    <p class="section-subtitle">دلّع مزاجك بلمسة حلاوة 🍦</p>
+                </div>
+
+                <div class="drinks-grid">
+                    <!-- ميلك شيك فراولة -->
+                    <div class="drink-card" data-category="milkshake offers">
+                        <div class="card-badges">
+                            <div class="badge discount">
+                                <i class="fas fa-tag"></i> خصم 20%
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/strawberry milkshake.jpg" alt="ميلك شيك فراولة" class="drink-img">
+                            <button class="quick-view" data-id="19">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">ميلك شيك فراولة</h3>
+                            <p class="drink-desc">ميلك شيك بنكهة الفراولة الطازجة مع قطع فراولة</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-strawberry"></i> فراولة طازجة</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب</span>
+                                    <span><i class="fas fa-ice-cream"></i> آيس كريم</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">11 د.ل</span>
+                                    <span class="current-price">7 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="19">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                
+                                     <button class="add-favorite"
+                                data-name="ميلك شيك فراولة"
+                                 data-img="images/strawberry milkshake.jpg"  >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ميلك شيك كراميل -->
+                    <div class="drink-card" data-category="milkshake bestseller">
+                        <div class="card-badges">
+                            <div class="badge bestseller">
+                                <i class="fas fa-crown"></i> الأكثر مبيعاً
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/caramel milkshake.jpg" alt="ميلك شيك كراميل" class="drink-img">
+                            <button class="quick-view" data-id="20">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">ميلك شيك كراميل</h3>
+                            <p class="drink-desc">ميلك شيك بنكهة الكراميل الغنية مع صوص الكراميل</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-candy-cane"></i> كراميل</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب</span>
+                                    <span><i class="fas fa-ice-cream"></i> آيس كريم</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">12د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="20">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                
+                                 <button class="add-favorite"
+                                data-name="ميلك شيك كراميل"
+                                 data-img="images/caramel milkshake.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ميلك شيك موكا -->
+                    <div class="drink-card" data-category="milkshake">
+                        <div class="card-image">
+                            <img src="images/moka milkshake.jpg" alt="ميلك شيك موكا" class="drink-img">
+                            <button class="quick-view" data-id="21">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">ميلك شيك موكا</h3>
+                            <p class="drink-desc">مزيج من القهوة والشوكولاتة في ميلك شيك كريمي</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-seedling"></i> قهوة</span>
+                                    <span><i class="fas fa-candy-cane"></i> شوكولاتة</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">11 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="21">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                  <button class="add-favorite"
+                                data-name="ميلك شيك موكا"
+                                 data-img="images/moka milkshake.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button>
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ميلك شيك فانيليا -->
+                    <div class="drink-card" data-category="milkshake">
+                        <div class="card-image">
+                            <img src="images/vanilla milkshake.jpg" alt="ميلك شيك فانيليا" class="drink-img">
+                            <button class="quick-view" data-id="22">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">ميلك شيك فانيليا</h3>
+                            <p class="drink-desc">ميلك شيك بنكهة الفانيليا الكلاسيكية مع كريمة</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-ice-cream"></i> فانيليا</span>
+                                    <span><i class="fas fa-wine-bottle"></i> حليب</span>
+                                    <span><i class="fas fa-cloud"></i> كريمة</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">12 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="22">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                
+                                 <button class="add-favorite"
+                                data-name="ميلك شيك فانيليا"
+                                 data-img="images/vanilla milkshake.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button> 
+
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم العصائر -->
+        <section class="drinks-section juices" id="juices">
+            <div class="container">
+                <div class="section-header">
+                    <div class="title-with-icon">
+                        <i class="fas fa-glass-whiskey"></i>
+                        <h2 class="section-title">العصائر الطبيعية</h2>
+                    </div>
+                    <p class="section-subtitle">انتعاش بطعم الطبيعة 🍹</p>
+                </div>
+
+                <div class="drinks-grid">
+                    <!-- عصير أناناس -->
+                    <div class="drink-card" data-category="juice bestseller">
+                        <div class="card-badges">
+                            <div class="badge bestseller">
+                                <i class="fas fa-crown"></i> الأكثر مبيعاً
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/pinapple.jpg" alt="عصير أناناس" class="drink-img">
+                            <button class="quick-view" data-id="23">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">عصير أناناس طازج</h3>
+                            <p class="drink-desc">عصير أناناس طازج منعش، مثالي للهضم</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-pineapple"></i> أناناس طازج</span>
+                                    <span><i class="fas fa-cube"></i> ثلج</span>
+                                    <span><i class="fas fa-leaf"></i> نعناع</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">12 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="23">
+                                    <i class="fas fa-cart-plus"> </i>
+                                 </button>
+                                    <button class="add-favorite"
+                                data-name= "عصير اناناس"
+                                 data-img="images/pinapple.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                               
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- عصير مانجو -->
+                    <div class="drink-card" data-category="juice">
+                        <div class="card-image">
+                            <img src="images/mango.jpg" alt="عصير مانجو" class="drink-img">
+                            <button class="quick-view" data-id="24">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">عصير مانجو حلو</h3>
+                            <p class="drink-desc">عصير مانجو طازج حلو المذاق، غني بالفيتامينات</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-lemon"></i> مانجو طازجة</span>
+                                    <span><i class="fas fa-cube"></i> ثلج</span>
+                                    <span><i class="fas fa-leaf"></i> سكر خفيف</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">10د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="24">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                
+                                 <button class="add-favorite"
+                                data-name= "عصير مانجو"
+                                 data-img="images/mango.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button> 
+
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- عصير مشكل -->
+                    <div class="drink-card" data-category="juice offers">
+                        <div class="card-badges">
+                            <div class="badge discount">
+                                <i class="fas fa-tag"></i> خصم 25%
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/koktel.jpg" alt="عصير مشكل" class="drink-img">
+                            <button class="quick-view" data-id="25">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">عصير مشكل طازج</h3>
+                            <p class="drink-desc">مزيج من الفواكه الطازجة (برتقال، تفاح، جزر، أناناس)</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-lemon"></i> برتقال</span>
+                                    <span><i class="fas fa-apple-alt"></i> تفاح</span>
+                                    <span><i class="fas fa-carrot"></i> جزر</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">14 د.ل</span>
+                                    <span class="current-price">10 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="25">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+
+                                 <button class="add-favorite"
+                                data-name= "عصير مشكل"
+                                 data-img="images/koktel.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button>  
+
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- عصير تفاح -->
+                    <div class="drink-card" data-category="juice">
+                        <div class="card-image">
+                            <img src="images/apple j.jpg" alt="عصير تفاح" class="drink-img">
+                            <button class="quick-view" data-id="26">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="drink-name">عصير تفاح بالقرفة</h3>
+                            <p class="drink-desc">عصير تفاح طازج مع نكهة القرفة الخفيفة</p>
+                            <div class="drink-info">
+                                <div class="ingredients">
+                                    <span><i class="fas fa-apple-alt"></i> تفاح طازج</span>
+                                    <span><i class="fas fa-cube"></i> ثلج</span>
+                                    <span><i class="fas fa-mortar-pestle"></i> قرفة</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">8 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="26">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                 <button class="add-favorite"
+                                data-name= "عصير تفاح"
+                                 data-img="images/apple j.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button>  
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- قسم الشاي المميز -->
+        <section class="drinks-section teas" id="teas">
+            <div class="container">
+                <div class="section-header">
+                    <div class="title-with-icon">
+                        <i class="fas fa-leaf"></i>
+                        <h2 class="section-title">الشاي المميز</h2>
+                    </div>
+                    <p class="section-subtitle">تذوق فنون الشاي من حول العالم 🍵</p>
+                    <div class="tea-badge">
+                        <i class="fas fa-heart"></i> صحي وطبيعي 100%
+                    </div>
+                </div>
+
+                <div class="drinks-grid">
+                    <!-- شاي أخضر -->
+                    <div class="drink-card" data-category="tea bestseller">
+                        <div class="card-badges">
+                            <div class="badge bestseller">
+                                <i class="fas fa-crown"></i> الأكثر مبيعاً
+                            </div>
+                            <div class="badge healthy">
+                                <i class="fas fa-heart"></i> صحي
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/green tea.jpg" alt="شاي أخضر" class="drink-img">
+                            <button class="quick-view" data-id="27">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <div class="tea-type-label">
+                                <i class="fas fa-leaf"></i>
+                                <span>شاي أخضر</span>
+                            </div>
+                            <h3 class="drink-name">شاي أخضر ياباني</h3>
+                            <p class="drink-desc">شاي أخضر طازج من أوراق الشاي اليابانية، غني بمضادات الأكسدة</p>
+                            <div class="drink-info">
+                                <div class="brew-info">
+                                    <span><i class="fas fa-thermometer-half"></i> 80°م</span>
+                                    <span><i class="fas fa-clock"></i> 3 دقائق</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">2 د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="27">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                                 <button class="add-favorite"
+                                data-name= "شاي اخضر" 
+                                 data-img="images/green tea.jpg">
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- شاي أحمر -->
+                    <div class="drink-card" data-category="tea">
+                        <div class="card-badges">
+                            <div class="badge popular">
+                                <i class="fas fa-fire"></i> شعبي
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/r tea.jpg" alt="شاي أحمر" class="drink-img">
+                            <button class="quick-view" data-id="28">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <div class="tea-type-label">
+                                <i class="fas fa-leaf"></i>
+                                <span>شاي أحمر</span>
+                            </div>
+                            <h3 class="drink-name">شاي احمر </h3>
+                            <p class="drink-desc">شاي سيلاني عالي الجودة، نكهة قوية وعميقة</p>
+                            <div class="drink-info">
+                                <div class="brew-info">
+                                    <span><i class="fas fa-thermometer-half"></i> 95°م</span>
+                                    <span><i class="fas fa-clock"></i> 4 دقائق</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="current-price">2د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="28">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                                <button class="add-favorite"
+                                data-name= "شاي احمر" 
+                                 data-img="images/r tea.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- شاي البابونج -->
+                    <div class="drink-card" data-category="tea offers">
+                        <div class="card-badges">
+                            <div class="badge discount">
+                                <i class="fas fa-tag"></i> خصم 20%
+                            </div>
+                            <div class="badge relaxing">
+                                <i class="fas fa-moon"></i> مهدئ
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/chamomile tea.jpg" alt="شاي البابونج" class="drink-img">
+                            <button class="quick-view" data-id="29">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                        </div>
+                        <div class="card-content">
+                            <div class="tea-type-label">
+                                <i class="fas fa-spa"></i>
+                                <span>شاي أعشاب</span>
+                            </div>
+                            <h3 class="drink-name">بابونج مهدئ</h3>
+                            <p class="drink-desc">بابونج عضوي طبيعي، مثالي للاسترخاء والنوم الهادئ</p>
+                            <div class="drink-info">
+
+                                <div class="brew-info">
+                                    <span><i class="fas fa-thermometer-half"></i> 90°م</span>
+                                    <span><i class="fas fa-clock"></i> 5 دقائق</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">4,5 د.ل</span>
+                                    <span class="current-price"> د.ل2,5</span>
+                                </div>
+                                <button class="add-to-cart" data-id="29">
+                                    <i class="fas fa-cart-plus"></i>
+                                </button>
+                                <button class="add-favorite"
+                                data-name= "بابونج مهدئ"
+                                 data-img="images/chamomile tea.jpg"  >
+                                 <i class="far fa-heart"></i>
+                                </button>
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+
+
+
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- شاي ماتشا -->
+                    <div class="drink-card" data-category="tea bestseller offers">
+                        <div class="card-badges">
+                            <div class="badge bestseller">
+                                <i class="fas fa-crown"></i> الأكثر مبيعاً
+                            </div>
+                            <div class="badge premium">
+                                <i class="fas fa-gem"></i> مميز
+                            </div>
+                            <div class="badge discount">
+                                <i class="fas fa-tag"></i> خصم 15%
+                            </div>
+                        </div>
+                        <div class="card-image">
+                            <img src="images/matcha tea.jpg" alt="شاي ماتشا" class="drink-img">
+                            <button class="quick-view" data-id="30">
+                                <i class="fas fa-eye"></i> نظرة سريعة
+                            </button>
+                             <button class="add-favorite"
+                                data-name= "شاي ماتشا "
+                                 data-img="images/matcha tea.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                        </div>
+                        <div class="card-content">
+                            <div class="tea-type-label">
+                                <i class="fas fa-star"></i>
+                                <span>ماتشا ياباني</span>
+                            </div>
+                            <h3 class="drink-name">ماتشا درجة أولى</h3>
+                            <p class="drink-desc">مسحوق الشاي الأخضر الياباني الأصلي، غني بمضادات الأكسدة</p>
+                            <div class="drink-info">
+                                <div class="benefits">
+                                </div>
+                                <div class="brew-info">
+                                    <span><i class="fas fa-thermometer-half"></i> 75°م</span>
+                                    <span><i class="fas fa-clock"></i> خاص</span>
+                                </div>
+                            </div>
+                            <div class="price-section">
+                                <div class="prices">
+                                    <span class="old-price">7د.ل</span>
+                                    <span class="current-price">3د.ل</span>
+                                </div>
+                                <button class="add-to-cart" data-id="30">
+                                    <i class="fas fa-cart-plus"> </i>
+                                </button>
+                                <button class="add-favorite"
+                                data-name= "شاي ماتشا "
+                                 data-img="images/matcha tea.jpg" >
+                                 <i class="far fa-heart"></i>
+                                </button> 
+                                <div class="delivery-check">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" class="delivery-checkbox" data-id="1">
+                                        <span class="checkmark"></span>
+                                        <span class="checkbox-text">
+                                            <i class="fas fa-home"></i>
+                                            توصيل إلى المنزل
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+    </main>
+<script>
+function loadFavorites() {
+    return JSON.parse(localStorage.getItem("favorites")) || [];
+}
+
+function saveFavorites(favorites) {
+    localStorage.setItem("favorites", JSON.stringify(favorites));
+}
+
+document.querySelectorAll(".add-favorite").forEach(btn => {
+
+    const name = btn.dataset.name;
+
+    // عند تحميل الصفحة: نلوّن القلب حسب التخزين
+    let favorites = loadFavorites();
+    if (favorites.some(item => item.name === name)) {
+        btn.innerHTML = '<i class="fas fa-heart"></i>';
+    } else {
+        btn.innerHTML = '<i class="far fa-heart"></i>';
+    }
+
+    btn.addEventListener("click", function () {
+        let favorites = loadFavorites();
+
+        const index = favorites.findIndex(item => item.name === name);
+
+        if (index === -1) {
+            favorites.push({
+                name: name,
+                img: btn.dataset.img,
+            });
+            btn.innerHTML = '<i class="fas fa-heart"></i>';
+        } else {
+            favorites.splice(index, 1);
+            btn.innerHTML = '<i class="far fa-heart"></i>';
+        }
+
+        saveFavorites(favorites);
+    });
+});
+</script>
+
+
+    <script src="finjanCoffee.js"></script>
+</body>
+
+</html>
